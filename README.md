@@ -199,9 +199,14 @@
   <a href="https://leetcode.com/u/Kushagra892/" target="_blank">
     <img src="https://leetcard.jacoblin.cool/Kushagra892?theme=tokyonight&font=Fira%20Code&ext=heatmap&border=0&radius=20" alt="LeetCode Stats & Heatmap" />
   </a>
+  <br/><br/>
+  <a href="https://github.com/Kushagra26102006/LeetCode-Solutions" target="_blank">
+    <img src="https://img.shields.io/badge/View_My-LeetCode_Solutions-FFA116?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="LeetCode Solutions Repo" />
+  </a>
 </div>
 
 <br/>
+
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                          CURRENT FOCUS                          -->
