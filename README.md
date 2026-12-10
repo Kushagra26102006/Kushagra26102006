@@ -1,4 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
+\<!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                         HEADER BANNER                           -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
@@ -71,21 +71,24 @@
 
 <div align="center">
 
-**Languages & Web Fundamentals**  
+**Languages & Web Fundamentals**
+<br/>
 <img src="https://skillicons.dev/icons?i=html,css,js,java&theme=dark" alt="HTML, CSS, JS, Java" />
 
 <br/><br/>
 
-**MERN Stack & Databases**  
-[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white]
-[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white]
-[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB]
-[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white]
-[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white]
+**MERN Stack & Databases**
+<br/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 
 <br/><br/>
 
-**Tools & Platforms**  
+**Tools & Platforms**
+<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
 
 </div>
@@ -120,7 +123,7 @@
 
 **🔵 IBM — JavaScript, React, Node & MongoDB**
 
-<img src="https://img.shields.io/badge/IBM_4--Course_Specialization-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+<img src="https://img.shields.io/badge/IBM_4--Course_Specialization-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Specialization" />
 <br/>
 <sub>🗓️ <b>Apr 9, 2026</b> &nbsp;|&nbsp; Coursera</sub>
 
@@ -129,7 +132,7 @@
 
 **🟡 University of Michigan — Web Design**
 
-<img src="https://img.shields.io/badge/UMich_5--Course_Specialization-00274C?style=for-the-badge&logo=coursera&logoColor=white" />
+<img src="https://img.shields.io/badge/UMich_5--Course_Specialization-00274C?style=for-the-badge&logo=coursera&logoColor=white" alt="UMich Specialization" />
 <br/>
 <sub>🗓️ <b>Feb 4, 2026</b> &nbsp;|&nbsp; Coursera</sub>
 
@@ -140,7 +143,7 @@
 
 **📊 LPU — Data Structures & Algorithms**
 
-<img src="https://img.shields.io/badge/DSA_Course-Grade_A-10b981?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/DSA_Course-Grade_A-10b981?style=for-the-badge&labelColor=0d1117" alt="DSA Grade A" />
 <br/>
 <sub>🗓️ <b>Jun–Jul 2026</b> &nbsp;|&nbsp; Centre for Professional Enhancement, LPU</sub>
 
@@ -149,7 +152,7 @@
 
 **🎗️ WNS Cares Foundation — CSR Internship**
 
-<img src="https://img.shields.io/badge/CyberSmart_Awareness-Completed-orange?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/CyberSmart_Awareness-Completed-orange?style=for-the-badge&labelColor=0d1117" alt="WNS Cares CSR" />
 <br/>
 <sub>🗓️ <b>Jul–Aug 2025</b> &nbsp;|&nbsp; WNS Cares Foundation</sub>
 
@@ -172,10 +175,10 @@
 ## 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kushagra26102006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Kushagra26102006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com?user=Kushagra26102006&theme=tokyonight&hide_border=true&border_radius=15&background=0d1117&ring=00D9FF&fire=FF6347&currStreakLabel=00D9FF&sideLabels=c9d1d9&dates=555555" alt="GitHub Streak" />
   <br/><br/>
-  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kushagra26102006&bg_color=0d1117&color=00D9FF&line=00D9FF&point=FF6347&area_color=00D9FF&area=true&hide_border=true" alt="Activity Graph" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kushagra26102006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
   <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kushagra26102006/Kushagra26102006/output/github-contribution-grid-snake-dark.svg" />
